@@ -1,0 +1,13 @@
+System Requirements
+Hardware Requirements
+Computer or Laptop
+
+
+Minimum 4 GB RAM
+
+
+Software Requirements
+Python 3.x
+
+
+Code editor (VS Code / PyCharm / IDLE)
